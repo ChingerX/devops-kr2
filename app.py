@@ -1,3 +1,4 @@
+# KR2: Chirkin
 import os
 import socket
 
